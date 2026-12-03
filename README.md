@@ -1,7 +1,7 @@
-# Caleb's Roblox Portfolio
+# Clutch Roblox Portfolio
 
-Static site (no build step), hosted on Vercel (project caleb-roblox-portfolio), auto-deployed from the `main` branch.
-Live: https://caleb-roblox-portfolio.vercel.app/
+Static site (no build step), hosted on Vercel (project clutch-roblox-portfolio), auto-deployed from the `main` branch.
+Live: https://clutch-roblox-portfolio.vercel.app/
 
 ## Adding work
 

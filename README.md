@@ -1,7 +1,7 @@
 # Caleb's Roblox Portfolio
 
-Static site (no build step), published with GitHub Pages from the `main` branch (root folder).
-Live: https://officalvalleyjunkremoval.com/roblox-portfolio/
+Static site (no build step), hosted on Vercel (project caleb-roblox-portfolio), auto-deployed from the `main` branch.
+Live: https://caleb-roblox-portfolio.vercel.app/
 
 ## Adding work
 
@@ -26,4 +26,4 @@ Live: https://officalvalleyjunkremoval.com/roblox-portfolio/
 - `link` / `linkLabel` are optional.
 - Newest entries go first in the list.
 
-3. Commit and push to `main`. GitHub Pages redeploys automatically (about 1 minute).
+3. Commit and push to `main`. Vercel redeploys automatically (under a minute).

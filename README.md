@@ -1,6 +1,7 @@
 # Caleb's Roblox Portfolio
 
-Static site (no build step), deployed on Netlify from the `main` branch.
+Static site (no build step), published with GitHub Pages from the `main` branch (root folder).
+Live: https://clutchh21.github.io/roblox-portfolio/
 
 ## Adding work
 
@@ -25,4 +26,4 @@ Static site (no build step), deployed on Netlify from the `main` branch.
 - `link` / `linkLabel` are optional.
 - Newest entries go first in the list.
 
-3. Commit and push to `main`. Netlify redeploys automatically.
+3. Commit and push to `main`. GitHub Pages redeploys automatically (about 1 minute).

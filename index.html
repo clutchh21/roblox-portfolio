@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caleb · Roblox Portfolio</title>
+  <meta name="description" content="Roblox UI, builds, and games by Caleb. In-game interfaces, Figma designs, maps, and full experiences.">
+  <meta name="theme-color" content="#00a2ff">
+
+  <!-- Discord / Open Graph preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Caleb · Roblox Portfolio">
+  <meta property="og:title" content="Caleb · Roblox Portfolio">
+  <meta property="og:description" content="Roblox UI, builds, and games. In-game interfaces, Figma designs, maps, and full experiences.">
+  <meta property="og:url" content="https://caleb-roblox-portfolio.netlify.app/">
+  <meta property="og:image" content="https://caleb-roblox-portfolio.netlify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://caleb-roblox-portfolio.netlify.app/og-image.png">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <span class="badge">Roblox Developer</span>
+      <h1>Caleb</h1>
+      <p class="lead">I design and build Roblox experiences: clean in-game UI, Figma mockups, detailed builds, and full games.</p>
+      <nav class="tabs" aria-label="Filter projects">
+        <button class="tab is-active" data-filter="all">All</button>
+        <button class="tab" data-filter="ui">UI</button>
+        <button class="tab" data-filter="builds">Builds</button>
+        <button class="tab" data-filter="games">Games</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="sections"></main>
+
+  <footer class="wrap footer">
+    <p>© <span id="year"></span> Caleb · Made for Roblox</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" aria-label="Close">✕</button>
+    <button class="lb-nav lb-prev" aria-label="Previous">‹</button>
+    <figure>
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" aria-label="Next">›</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

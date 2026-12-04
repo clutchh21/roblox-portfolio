@@ -4,25 +4,34 @@
       "id": "fishing-hud",
       "title": "Fishing Game HUD",
       "category": "ui",
-      "tags": ["In-game"],
-      "caption": "Main game HUD with chunky Shop and Index buttons, quick egg and pet menu buttons, and live distance and cash counters, kept to the screen edges so the view stays clear.",
-      "images": ["images/fishing-hud-1.png"]
+      "tags": [
+        "In-game"
+      ],
+      "images": [
+        "images/fishing-hud-1.png"
+      ]
     },
     {
       "id": "button-kit",
       "title": "Textured Button Kit",
       "category": "ui",
-      "tags": ["UI Kit"],
-      "caption": "A reusable button set in seven colors, with square, wide, and round shapes plus a close button, all sharing one tiled texture so every menu looks consistent.",
-      "images": ["images/button-kit-1.png"]
+      "tags": [
+        "UI Kit"
+      ],
+      "images": [
+        "images/button-kit-1.png"
+      ]
     },
     {
       "id": "dummy-upgrades-shop",
       "title": "Dummy Upgrades Shop",
       "category": "ui",
-      "tags": ["In-game"],
-      "caption": "Upgrade shop for Hit Damage, Cash per Hit, and Attack Speed, showing level progress, the next multiplier, cost, and Buy / Max buttons, with a cash counter on top.",
-      "images": ["images/dummy-upgrades-shop-1.png"]
+      "tags": [
+        "In-game"
+      ],
+      "images": [
+        "images/dummy-upgrades-shop-1.png"
+      ]
     }
   ]
 }

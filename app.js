@@ -1,8 +1,6 @@
 // Renders the portfolio from projects.json. To add work, edit projects.json only.
 const SECTIONS = [
-  { key: "ui",     title: "Roblox UI", sub: "In-game interfaces and Figma designs" },
-  { key: "builds", title: "Builds",    sub: "Maps, environments, and models" },
-  { key: "games",  title: "Games",     sub: "Full experiences" },
+  { key: "ui",     title: "Roblox UI", sub: "" },
 ];
 
 const TAG_CLASS = { "figma": "figma", "in-game": "ingame" };
@@ -27,7 +25,7 @@ function card(p) {
     <div class="card-body">
       ${tags ? `<div class="tags">${tags}</div>` : ""}
       <h3>${esc(p.title)}</h3>
-      <p>${esc(p.caption)}</p>
+      ${p.caption ? `<p>${esc(p.caption)}</p>` : ""}
       ${link}
     </div></article>`;
 }
@@ -37,29 +35,12 @@ function render(projects) {
   root.innerHTML = SECTIONS.map((s) => {
     const items = projects.filter((p) => p.category === s.key);
     return `<section class="section" id="${s.key}" data-section="${s.key}">
-      <div class="section-head"><h2>${s.title}</h2><p>${s.sub}</p></div>
+      <div class="section-head"><h2>${s.title}</h2>${s.sub ? `<p>${s.sub}</p>` : ""}</div>
       ${items.length
         ? `<div class="grid">${items.map(card).join("")}</div>`
         : `<div class="empty">New ${s.title.toLowerCase()} work coming soon.</div>`}
     </section>`;
   }).join("");
-}
-
-// Filter tabs
-function setupTabs() {
-  const tabs = document.querySelectorAll(".tab");
-  const apply = (f) => {
-    tabs.forEach((t) => t.classList.toggle("is-active", t.dataset.filter === f));
-    document.querySelectorAll(".section").forEach((s) => {
-      s.hidden = f !== "all" && s.dataset.section !== f;
-    });
-  };
-  tabs.forEach((t) => t.addEventListener("click", () => {
-    apply(t.dataset.filter);
-    history.replaceState(null, "", t.dataset.filter === "all" ? location.pathname : "#" + t.dataset.filter);
-  }));
-  const hash = location.hash.slice(1);
-  if (["ui", "builds", "games"].includes(hash)) apply(hash);
 }
 
 // Lightbox
@@ -112,7 +93,6 @@ fetch("projects.json", { cache: "no-cache" })
   .then((data) => {
     const projects = data.projects || [];
     render(projects);
-    setupTabs();
     setupLightbox(projects);
   })
   .catch(() => render([]));
